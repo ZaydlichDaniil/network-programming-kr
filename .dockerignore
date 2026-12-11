@@ -1,0 +1,12 @@
+.git
+.github
+.idea
+tests
+client.py
+__pycache__/
+*.pyc
+.pytest_cache
+.coverage
+coverage.xml
+reports/
+.venv
