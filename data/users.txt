@@ -1,0 +1,2 @@
+admin:qwerty
+manager:shop2026

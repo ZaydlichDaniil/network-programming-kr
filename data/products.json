@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Running shoes",
+    "price": 2899,
+    "size": "42",
+    "weight": 0.6
+  },
+  {
+    "id": 2,
+    "title": "Yoga mat",
+    "price": 650,
+    "size": "183x61",
+    "weight": 1.2
+  },
+  {
+    "id": 3,
+    "title": "Dumbbell",
+    "price": 499,
+    "size": "5kg",
+    "weight": 5.0
+  }
+]
