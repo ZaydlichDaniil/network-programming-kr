@@ -1,4 +1,4 @@
-# flask-shop-ci
+# network-programming-kr
 
 Курсова робота з дисципліни «Мережне програмування»: веб-сервер на Flask (з ЛБ2)
 + REST API каталогу спортивного магазину (з ЛБ3) з HTTP Basic аутентифікацією,
@@ -46,14 +46,14 @@ Dockerfile
 
 ## Docker
 
-    docker build -t flask-shop-ci .
-    docker run --rm -p 8000:8000 flask-shop-ci
+    docker build -t network-programming-kr .
+    docker run --rm -p 8000:8000 network-programming-kr
     curl -u admin:qwerty http://localhost:8000/items
 
 З Docker Hub (після успішного CI):
 
-    docker pull <логін>/flask-shop-ci:latest
-    docker run --rm -p 8000:8000 <логін>/flask-shop-ci:latest
+    docker pull <логін>/network-programming-kr:latest
+    docker run --rm -p 8000:8000 <логін>/network-programming-kr:latest
 
 ## Налаштування CI (один раз)
 
